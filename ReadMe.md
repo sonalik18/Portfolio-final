@@ -1,140 +1,99 @@
+# Sonali Kulkarni – Personal Portfolio Website
+
 <div align="center">
-  
- 
-  <br />
 
-  <h2 align="center">Responsive Portfolio Website</h2>
+  <h2>Responsive Personal Portfolio Website</h2>
 
-  Responsive Portfolio Website using HTML, CSS, and JavaScript.
+  <p>A professional and responsive portfolio website showcasing my skills, projects, education, and experience as a Software Developer.</p>
 
-  <a href=><strong>➥ Live Demo</strong></a>
+  **Developed by Sonali Kulkarni**
+
+  <a href="https://sonali-portfolio1.netlify.app/"><strong>➥ Live Demo</strong></a>
+
+  <br/><br/>
+
+  <a href="https://github.com/sonalik18">GitHub</a> •
+  <a href="https://www.linkedin.com/in/sonali-kulkarni-365249228/">LinkedIn</a>
 
 </div>
 
-<br />
+---
+
+## About Me
+
+Hello! I'm **Sonali Kulkarni**, a passionate Software Developer with knowledge of Frontend and Full Stack Development.
+
+I enjoy building responsive, user-friendly, and interactive web applications using modern web technologies. I am continuously learning and improving my technical skills.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- jQuery
+- Bootstrap Icons
+- AOS Animation Library
+- Google Fonts
+
+## Features
+
+- Responsive Navigation Bar
+- Home / Hero Section
+- About Me Section
+- Expertise Section
+- Skills Section
+- Projects / Portfolio Section
+- Testimonials Section
+- Blog Section
+- Contact Section
+- Footer Section
+- Smooth Scrolling and Animations
+- Mobile-Friendly Design
+
+## Project Preview
 
 ### Desktop Preview
 
-https://github.com/pawantech12/portfolio-website/assets/118673866/0322c419-a173-4aa9-a360-b09bd7bd24aa
+The portfolio website includes a clean, modern, and responsive design for desktop, tablet, and mobile devices.
 
-### Prerequisites
+## Prerequisites
 
-Before you begin, ensure you have met the following requirements:
+Before running this project, you should have basic knowledge of:
 
-* You Should Know Basic or Intermediate of HTML ,CSS and JavaScript
-* This website is developed by bootstrap 5 copy below code :
-```
-<!--- Bootstrap 5 css CDN Link --->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
 
-<!-- bootstrap javascript cdn link  -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
-```
+## Run Locally
 
-* JQuery CDN LInk :
-```
-<!-- JavaScript jQuery CDN -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-```
+To run this project on your local machine:
 
-* Bootstrap Icon :
-```
-<!-- bootstrap icon cdn link  -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css"/>
-```
-
-### AOS Animation Library Installation
-
-### Basic
-Add Styles in `<head>` :
-```css
-<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-```
-Add script right before closing `</body>` tag, and initialize AOS :
-```js
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-<script>
-  AOS.init();
-</script>
-```
-
-### Using package managers
-
-Install `aos` package:
-* `yarn add aos@next`
-* or `npm install --save aos@next`
-
-Import script, styles and initialize AOS:
-```js
-import AOS from 'aos';
-import 'aos/dist/aos.css'; // You can also use <link> for styles
-// ..
-AOS.init();
-```
-
-In order to make it work you'll have to make sure your build process has configured styles loader, and bundles it all correctly.
-If you're using [Parcel](https://parceljs.org/) however, it will work out of the box as provided.
-
-### How to use it ?
-1. Initialize AOS :
-```js
-// initializing AOS library
-AOS.init({
-  duration: 1000,
-  offset: 50,
-});
-```
-
-2. Set animation using `data-aos` attribute:
-```
-<div data-aos="fade-in"></div>
-```
-
-* For More Guidence Click on <a href="https://github.com/michalsnik/aos/blob/next/README.md">AOS Animation</a>
-
-### Project Contain
-
-* Sticky Responsive Navigation Bar
-* Hero Section
-* Expertise section
-* Skill Section with Progress Animation
-* Working Portfolio Section
-* Testimonial Section
-* Blog Section
-* Contact Section
-* Footer Section
-* Fully Responsive for all devices
-
-### Font Family
- 
- * I have Used Google Fonts - Josefin Sans 
-```
-<!-- google font link -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-```
-
-### Run Locally
-
-To run **Personal Portfolio** locally, run this command on your git bash:
-
-Linux and macOS:
+**Step 1: Clone the repository**
 
 ```bash
-sudo git clone https://github.com/pawantech12/portfolio-website.git
+git clone https://github.com/sonalik18/Portfolio-final.git
 ```
 
-Windows:
+**Step 2: Open the project folder**
 
 ```bash
-git clone https://github.com/pawantech12/portfolio-website.git
+cd Portfolio-final
 ```
 
-### Contact
+**Step 3: Run the project**
 
-If you want to contact with me you can reach me at [Instagram](https://www.instagram.com/codewithpawan/).
+Open `index.html` in your browser or use the Live Server extension in VS Code.
 
-### License
+## Connect With Me
 
-This project is **Free To Use** and does not contains any license.
+- **Name:** Sonali Kulkarni
+- **GitHub:** [sonalik18](https://github.com/sonalik18)
+- **LinkedIn:** [Sonali Kulkarni](https://www.linkedin.com/in/sonali-kulkarni-365249228/)
+- **Portfolio:** [Visit My Portfolio](https://sonali-portfolio1.netlify.app/)
+
+## License
+
+This project is created for personal portfolio and learning purposes.
+
