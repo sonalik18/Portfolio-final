@@ -1,0 +1,836 @@
+/* Apply Google font over entire website */
+body, html {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 400;
+    background-color: rgb(197, 241, 241);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  
+  * {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+  
+  /* Navbar menu icon */
+  .nav-menu {
+    border: none;
+    background-color: #fff;
+    font-size: 1.5rem;
+    color: #fca61f;
+  }
+  
+  /* Navbar links */
+  .navbar-nav a {
+    color: black;
+    position: relative;
+  }
+  
+  .navbar-nav a:hover {
+    color: #1f7ffc;
+  }
+  
+  .navbar-nav a:after {
+    background: none repeat scroll 0 0 transparent;
+    bottom: 0;
+    content: "";
+    display: block;
+    height: 2px;
+    left: 50%;
+    top: 35px;
+    position: absolute;
+    background: #d1fa2d;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+    width: 0;
+  }
+  
+  .navbar-nav a:hover:after {
+    width: 100%;
+    left: 0;
+  }
+  
+  /* Contact button */
+  .c-btn {
+    border: none;
+    background: #f46a15;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .c-btn:hover {
+    background: #d35400;
+  }
+  
+  /* Home Section */
+  .home {
+    background: linear-gradient(33deg, rgb(216, 178, 234) 0%, rgba(235, 129, 184, 0.6) 70%);
+    min-height: 75vh;
+    padding: 3rem 2rem;
+  }
+  
+  .home h2 {
+    font-weight: 700;
+    font-size: 3.8rem;
+    line-height: 1.3;
+    color: #3f396d;
+  }
+  
+  .home .c-orange {
+    color: #f46a15;
+  }
+  
+  .home p {
+    font-size: 1.8rem;
+    margin-top: 1.2rem;
+    color: #444;
+  }
+  
+  .home button.c-btn,
+  .home .link {
+    margin-top: 2rem;
+    font-size: 1.9rem;
+  }
+  
+  .home .link {
+    color: #f46a15;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  .home .link:hover {
+    text-decoration: underline;
+  }
+  
+  
+
+
+
+  /* Expertise Section */
+.expertise .heading {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .expertise small {
+    color: #f46a15;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  
+  .expertise h3 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-top: 0.3rem;
+    color: #3f396d;
+  }
+  
+  .expertise .heading {
+    text-align: center;
+  }
+  
+  /* Service cards */
+  .service-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .service-card:hover {
+    box-shadow: 0 4px 25px rgba(244, 106, 21, 0.4);
+  }
+
+  .service-card .content {
+    text-align: center !important;
+  }
+  
+  
+  .service-card img {
+    margin: 0 auto;
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .service-card h4 {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #3f396d;
+  }
+  
+  .service-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 0.5rem;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .home h2 {
+      font-size: 2.5rem;
+    }
+    .home p {
+      font-size: 1.6rem;
+    }
+    .expertise h3 {
+      font-size: 1.9rem;
+    }
+    
+    /* Make the card text centered on mobile */
+    .service-card .content {
+      text-align: center !important;
+    }
+    
+    /* Smaller padding for cards */
+    .service-card {
+      padding: 1rem;
+    }
+    
+    /* Reduce image width on small screens */
+    .service-card img {
+      width: 50% !important;
+    }
+  }
+  
+
+  @media (max-width: 768px) {
+    .expertise .row {
+      justify-content: center !important;
+    }
+    .expertise .col-10 {
+      max-width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .service-card .content {
+      text-align: center;
+    }
+  }
+
+  
+  @media (max-width: 768px) {
+  /* Center the row content horizontally */
+  .expertise .row {
+    justify-content: center !important;
+  }
+
+  /* On mobile, make columns take almost full width and center */
+  .expertise .col-10 {
+    max-width: 90%;  /* you can adjust width */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Center text inside cards */
+  .service-card .content {
+    text-align: center;
+  }
+}
+
+
+ /* Expertise Section end    education section*/
+
+
+
+
+
+
+
+
+
+
+
+/* Service Card */
+.service-card {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Light shadow */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Service Card Hover Effect */
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Image Styling */
+
+.service-card .img img {
+    width: 400px;  /* Increased width */
+    height: 120px;  /* Height remains proportional */
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Hover Effect */
+.service-card .img img:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service-card .img img {
+        width: 300px; /* Adjust width for small screens */
+        height: 200px; /* Adjust height for small screens */
+    }
+}
+
+
+/* Content Styling */
+.service-card .content h4 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+.service-card .content p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column; /* Stacks images on small screens */
+    }
+    
+    .service-card .img img {
+        width: 80%; /* Adjust width for small screens */
+    }
+}
+
+.heading small{
+    color: #6f34fe;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.filter-item.active {
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+  }
+  
+.heading h3{
+    margin-top: 0.5rem;
+    color: #3f396d;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.expertise h4{
+    color: #3f396d;
+    font-weight: 700;
+}
+.expertise a{
+    text-decoration: none;
+    color: #fca61f;
+}
+.expertise a:hover{
+    color: #6f34fe;
+}
+.expertise .service-card{
+    text-align: center;
+    padding: 15px 15px;
+    border-radius: 0.7rem;
+}
+
+
+
+
+
+
+
+/* skill section starts */
+.skill{
+    background-color: rgb(234, 234, 249);
+}
+.progress-card{
+    padding: 12% 10% 10% 15%;
+    background-color: #fff;
+    text-align: center;
+    border-radius: 10%;
+}
+.progress-card:hover{
+    transform: scale(1.1,1.1);
+    transition-duration: 0.6s;
+}
+.circular-progress{
+    position: relative;
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    background: conic-gradient(#7d2ae8 3.6deg, #ededed 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.circular-progress::before{
+    content: "";
+    position: absolute;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+.progress-value{
+    position: relative;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.html-progress{
+    color: #fca61f;
+}
+.javascript-progress{
+    color: #6f34fe;
+}
+.php-progress{
+    color: #20c997;
+}
+.reactjs-progress{
+    color: #3f396d;
+}
+.text{
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.heading p{
+    font-size: 1.3rem;
+}
+
+/* portfolio section starts */
+#myBtnContainer{
+    margin-bottom: 45px;
+}
+#myBtnContainer button{
+  border: none;
+  color: black;
+  background: transparent;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;   
+  display: inline-block;
+  margin: 0 25px;
+}
+#myBtnContainer button:hover{
+    color: #fca61f;
+}
+
+#myBtnContainer button:focus{
+    outline: none;
+}
+.post .content h4{
+    font-size: 1rem;
+    font-weight: 700;
+}
+.post .card{
+    border: none;
+}
+
+.portfolio .card-img-top {
+    width: 100%; /* Ensures images take full width of card */
+    height: 250px; /* Set a fixed height for uniformity */
+    object-fit: cover; /* Ensures images are properly scaled and cropped */
+    border-radius: 10px; /* Optional: Adds rounded corners */
+}
+
+
+
+
+/*skills in mobile view*/
+
+@media (max-width: 768px) {
+    /* Center the main row and force columns full width */
+    .skill .row.justify-content-evenly {
+      justify-content: center !important;
+      flex-wrap: wrap;
+    }
+  
+    /* Make columns full width and center content */
+    .skill .col-10.col-md-5 {
+      max-width: 100% !important;
+      flex: 0 0 100% !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+      text-align: center;
+    }
+  
+    /* Center all progress cards */
+    .progress-card {
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding: 20% 15% 15% 15%;
+      max-width: 200px;
+    }
+  
+    /* Center circular progress container */
+    .circular-progress {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    /* Center heading content text and button */
+    .skill-detail .heading {
+      text-align: center !important;
+    }
+  
+    .skill-detail .c-btn {
+      display: inline-block;
+      margin: 0 auto !important;
+    }
+  }
+
+  
+
+  .circular-progress {
+    position: relative;
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    background: conic-gradient(#7d2ae8 3.6deg, #ededed 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;  /* center horizontally */
+    margin-right: auto; /* center horizontally */
+  }
+  
+  .progress-value {
+    position: relative;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;       /* full width */
+    line-height: 130px; /* vertically center inside the circle height */
+    user-select: none; /* optional, disables text selection */
+  }
+
+  @media (max-width: 768px) {
+    .progress-value {
+      font-size: 1.3rem;
+      line-height: 130px; /* adjust if needed */
+    }
+  }
+  
+
+/*skills section in mobile view end */
+
+
+
+
+
+/* testimonial section starts */
+.testimonial img:hover{
+    transform: scale(1.2,1.2);
+    transition-duration: 1s;
+}
+.testimonial h4{
+    color: #3f396d;
+}
+.testimonial i{
+    font-size: 2.9rem;
+    color: #fca61f;
+    
+}
+.testimonial .nextprev-btn{
+    border: none;
+    background-color: #fff;
+}
+.prev:hover,.prev-btn:hover{
+    color:#6f34fe;
+    transform: translateX(-10px);
+    transition-duration: 1s;
+}
+.next:hover,.next-btn:hover{
+    color:#6f34fe;
+    transform: translateX(10px);
+    transition-duration: 1s;
+}
+.testimonial img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: auto;
+    margin-top: 7rem; /* 👈 This moves the image down slightly */
+}
+
+
+.testimonial img:hover {
+    transform: scale(1.2);
+    transition-duration: 1s;
+}
+
+
+
+
+/* blog section starts */
+.blog{
+    background-color: #f2f2ff;
+}
+.blog .blogpost .card{
+    border: none;
+    border-radius: 5%;
+}
+.nav-bg{
+    background-color: #fff;
+}
+
+.blog .blogpost small{
+    color: #6f34fe;
+    font-size: 1.1rem;
+}
+.blog .blogpost h4,.blogpost a{
+    color: #3f396d;
+    font-weight: 700;
+    margin-top: 1rem;
+    text-decoration: none;
+}
+.blogpost a:hover{
+    color: #fca61f;
+}
+.blog .blogpost .read-more-btn{
+    text-decoration: none;
+    color: #fca61f;
+    font-size: 1.1rem;
+}
+.blog .blogpost .read-more-btn:hover{
+    color: #6f34fe;
+}
+
+.blog .blogpost-container {
+    display: flex;
+    justify-content: space-evenly; /* Adjusts spacing */
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    gap: 20px; /* Adds spacing between cards */
+}
+
+.blog .blogpost {
+    flex: 1; /* Allows flexible sizing */
+    min-width: 300px; /* Ensures minimum width for responsiveness */
+    max-width: 400px; /* Prevents too wide cards */
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .blog .heading small {
+      font-size: 1.7rem;
+    }
+  
+    .blog .heading h3 {
+      font-size: 1.9rem;
+    }
+  
+    .blog .card-body h4 {
+      font-size: 1.1rem;
+    }
+  
+    .blog .card-body p {
+      font-size: 0.9rem;
+    }
+  
+    .blog .blogpost-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .blog .blogpost {
+      max-width: 90%;
+    }
+  }
+
+  
+@media (max-width: 768px) {
+    * {
+      text-align: center !important;
+    }
+  
+    .row,
+    .portfolio-body,
+    .testimonial .carousel-item .row,
+    .blog .row.justify-content-evenly,
+    .about .row,
+    .contact .row {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+  
+    img {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .card,
+    .col,
+    .col-10,
+    .col-md-6,
+    .col-lg-4 {
+      margin-left: auto !important;
+      margin-right: auto !important;
+      float: none !important;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .contact-form {
+      margin-left: auto !important;
+      margin-right: auto !important;
+      max-width: 90%; /* thoda width kami karun center karaycha */
+    }
+  
+    .contact-form .form-control {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center; /* placeholder ani typed text center madhe yeil */
+    }
+  }
+  
+
+
+/* styling modal group  */
+.btn-c{
+    margin-left: 94%;
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    margin-top: -3%;
+}
+.btn-c i{
+    color: #fca61f;
+}
+.modal-body .content span{
+    font-size: 1rem;
+}
+.modal-body .content small{
+    font-size: 1rem;
+    color: #6f34fe;
+}
+
+
+/* contact section starts */
+.contact {
+  background-color: #f3f3f3;
+}
+
+.contact-details i {
+  font-size: 1.5rem;
+  color: #fca61f;
+}
+
+.contact-details p {
+  font-size: 1.2rem;
+  margin-left: 1rem;
+}
+
+.contact-form .form-control:focus {
+  box-shadow: none;
+  border: 1px solid #fca61f;
+}
+
+.contact-form .form-control {
+  padding: 10px;
+  width: 100%;
+}
+
+.contact-details a {
+  text-decoration: none;
+  color: #000;
+  font-size: 1.2rem;
+}
+
+.contact-details a:hover {
+  color: #fca61f;
+}
+
+/* footer section starts */
+footer{
+    background-color: #211e39;
+}
+
+footer .link-group a{
+    margin-left: 10px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+footer .link-group a:hover{
+    color: #fca61f;
+}
+.social-links button{
+    border: none;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+    background-color: #fff;
+    padding: 14px 15px 10px 15px;
+}
+.social-links .dribble{
+    color: #f33a7e;
+}
+.social-links button:hover{
+    color: #fff;
+    transform: translateY(-20px);
+    transition-duration: 1s;
+}
+.social-links .dribble:hover{
+    background-color: #f33a7e;
+}
+.social-links .whatsapp{
+    color: #25D366;
+}
+.social-links .whatsapp:hover{
+    background-color: #25D366;
+}
+.social-links .behance{
+    color: #255afc;
+}
+.social-links .behance:hover{
+    background-color: #255afc;
+}
+
+/* styling back to top button */
+#btn-back-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: none;
+    font-size: 1.4rem;
+    background-color: #fca61f;
+    color: #fff;
+    animation: pulse 3s infinite;
+}
+
+/* highlighted to project content when i have clicked */
+.filter-item.active {
+    background-color: #fbe9e7;
+    color: #ff6f00;
+    border-bottom: 3px solid #ff6f00;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 5px 10px;
+  }
+  
+  .filter-item.active {
+    background-color: #fca61f; /* Change to your desired color */
+    color: white; /* Change text color if needed */
+}
