@@ -8,7 +8,7 @@
 
   **Developed by Sonali Kulkarni**
 
-  <a href="https://sonali-portfolio1.netlify.app/"><strong>➥ Live Demo</strong></a>
+  <a href="https://sonalifinalportfolio.netlify.app/"><strong>➥ Live Demo</strong></a>
 
   <br/><br/>
 
@@ -68,8 +68,6 @@ Before running this project, you should have basic knowledge of:
 
 ## Run Locally
 
-To run this project on your local machine:
-
 **Step 1: Clone the repository**
 
 ```bash
@@ -91,9 +89,12 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 - **Name:** Sonali Kulkarni
 - **GitHub:** [sonalik18](https://github.com/sonalik18)
 - **LinkedIn:** [Sonali Kulkarni](https://www.linkedin.com/in/sonali-kulkarni-365249228/)
-- **Portfolio:** [Visit My Portfolio](https://sonali-portfolio1.netlify.app/)
+- **Portfolio:** [Visit My Portfolio](https://sonalifinalportfolio.netlify.app/)
+
+## Live Website
+
+**Portfolio URL:** https://sonalifinalportfolio.netlify.app/
 
 ## License
 
 This project is created for personal portfolio and learning purposes.
-
